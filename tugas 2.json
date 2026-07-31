@@ -1,0 +1,231 @@
+[
+{
+  "nama": "Charmander",
+  "nama_jepang": "Hitokage",
+  "nomor_pokedex": "#0004",
+  "kategori": "Lizard Pokémon (Pokémon Kadal)",
+  "generasi": "Generasi I",
+  "tipe": [
+    "Api"
+  ],
+  "tinggi": "0.6 meter",
+  "berat": "8.5 kilogram",
+  "gender": {
+    "jantan": "87.5%",
+    "betina": "12.5%"
+  },
+  "kemampuan": {
+    "utama": "Blaze",
+    "tersembunyi": "Solar Power"
+  },
+  "warna_tubuh": "Oranye",
+  "warna_perut": "Krem",
+  "warna_mata": "Biru",
+  "habitat": "Daerah Pegunungan, bebatuan, dan tempat yang hangat.",
+  "asal_region": "Kanto",
+  "evolusi": [
+    {
+      "level": 16,
+      "nama": "Charmeleon"
+    },
+    {
+      "level": 36,
+      "nama": "Charizard"
+    }
+  ],
+  "kelebihan": [
+    "Serangan tipe Api yang kuat.",
+    "Mudah di latih.",
+    "Cepat berkembang menjadi Pokémon yang kuat.",
+    "Efektif melawan Pokémon tipe Rumput, Es, Serangga, dan Baja."
+  ],
+  "kelemahan": [
+    "Air",
+    "Tanah",
+    "Batu"
+  ],
+  "kepribadian": [
+    "Berani",
+    "Setia",
+    "Penuh semangat",
+    "Pantang menyerah",
+    "Aktif"
+  ],
+  "ciri_khas": [
+    "Memiliki api di ujung ekor.",
+    "Api akan menyala terang saat sehat dan bersemangat.",
+    "Api mengecil ketika lemah atau sakit.",
+    "Jika api padam, Charmander tidak dapat bertahan hidup."
+  ],
+  "makanan_favorit": [
+    "Buah-buahan",
+    "Berry",
+    "Makanan Pokémon"
+  ],
+  "kemampuan_bertarung": [
+    "Ember",
+    "Scratch",
+    "Growl",
+    "Flamethrower",
+    "Fire Fang",
+    "Fire Spin",
+    "Inferno",
+    "Slash"
+  ],
+  "status": "Basic Pokémon",
+  "trainer_terkenal": [
+    "Ash Ketchum",
+    "Leon"
+  ],
+  "debut_anime": "Pokémon Episode 11 - Charmander – The Stray Pokémon",
+  "deskripsi": "Charmander adalah Pokémon bertipe Api dari Region Kanto. Pokémon ini dikenal karena api yang menyala di ujung ekornya. Nyala api tersebut mencerminkan kondisi kesehatan dan emosinya. Charmander merupakan salah satu Pokémon starter paling populer dan akan berevolusi menjadi Charmeleon, lalu Charizard yang memiliki kekuatan luar biasa.",
+  "fakta_unik": [
+    "Merupakan salah satu dari tiga Pokémon starter Region Kanto.",
+    "Maskot Pokémon yang sangat populer di seluruh dunia.",
+    "Api di ekornya tidak boleh padam.",
+    "Saat berevolusi menjadi Charizard, ia dapat terbang dan menghembuskan api yang sangat panas."
+  ]
+  
+},
+
+{
+  "nama": "Palkia",
+  "nomor_pokedex": "#0484",
+  "kategori": "Spatial Pokémon",
+  "tipe": [
+    "Air",
+    "Naga"
+  ],
+  "generasi": "IV",
+  "tinggi": "4.2 m",
+  "berat": "336 kg",
+  "kemampuan": "Pressure",
+  "asal": "Sinnoh",
+  "status": "Legendary Pokémon",
+  "evolusi": "Tidak ada",
+  "kelemahan": [
+    "Dragon",
+    "Fairy"
+  ],
+  "ciri_khas": "Mengendalikan ruang (Space) dan memiliki tubuh berwarna putih-ungu.",
+  "deskripsi": "Palkia adalah Pokémon Legendaris bertipe Air/Naga yang dikenal sebagai penguasa ruang dan merupakan anggota Creation Trio bersama Dialga dan Giratina."
+},
+
+{
+  "nama": "Heatran",
+  "nomor_pokedex": "#0485",
+  "kategori": "Lava Dome Pokémon",
+  "tipe": [
+    "Api",
+    "Baja"
+  ],
+  "generasi": "IV",
+  "tinggi": "1.7 m",
+  "berat": "430 kg",
+  "kemampuan": "Flash Fire",
+  "asal": "Sinnoh",
+  "status": "Legendary Pokémon",
+  "evolusi": "Tidak ada",
+  "kelemahan": [
+    "Air",
+    "Tanah",
+    "Petarung"
+  ],
+  "ciri_khas": "Hidup di gunung berapi dan memiliki tubuh baja yang tahan panas.",
+  "deskripsi": "Heatran adalah Pokémon Legendaris bertipe Api/Baja dari Region Sinnoh yang hidup di kawah gunung berapi dan mampu bertahan di suhu yang sangat tinggi."
+},
+{
+  "nama": "Terapagos",
+  "nomor_pokedex": "#1024",
+  "kategori": "Tera Pokémon",
+  "tipe": [
+    "Normal"
+  ],
+  "generasi": "IX",
+  "tinggi": "1.7 m",
+  "berat": "77.0 kg",
+  "kemampuan": "Tera Shift",
+  "asal": "Paldea",
+  "status": "Legendary Pokémon",
+  "evolusi": "Tidak ada",
+  "kelemahan": [
+    "Petarung"
+  ],
+  "ciri_khas": "Tubuh berbentuk kristal dengan kekuatan Terastal yang dapat berubah ke Stellar Form.",
+  "deskripsi": "Terapagos adalah Pokémon Legendaris dari Region Paldea yang memiliki kekuatan Terastal dan mampu berubah menjadi Stellar Form saat bertarung."
+},
+{
+  "nama": "Pecharunt",
+  "nomor_pokedex": "#1025",
+  "kategori": "Mythical Pokémon",
+  "tipe": [
+    "Racun",
+    "Hantu"
+  ],
+  "generasi": "IX",
+  "tinggi": "0.3 m",
+  "berat": "0.3 kg",
+  "kemampuan": "Poison Puppeteer",
+  "asal": "Kitakami",
+  "status": "Mythical Pokémon",
+  "evolusi": "Tidak ada",
+  "kelemahan": [
+    "Tanah",
+    "Hantu",
+    "Gelap",
+    "Psikis"
+  ],
+  "ciri_khas": "Berbentuk seperti buah persik ungu dengan cangkang besar dan mampu mengendalikan lawan menggunakan racun.",
+  "deskripsi": "Pecharunt adalah Pokémon Mythical bertipe Racun/Hantu dari Kitakami yang memiliki kemampuan mengendalikan target melalui racun khusus."
+},
+{
+  "nama": "Hydrapple",
+  "nomor_pokedex": "#1019",
+  "kategori": "Apple Nectar Pokémon",
+  "tipe": [
+    "Rumput",
+    "Naga"
+  ],
+  "generasi": "IX",
+  "tinggi": "1.8 m",
+  "berat": "93.0 kg",
+  "kemampuan": "Supersweet Syrup",
+  "asal": "Paldea",
+  "status": "Pokémon",
+  "evolusi": "Evolusi dari Dipplin",
+  "kelemahan": [
+    "Es",
+    "Naga",
+    "Peri",
+    "Serangga",
+    "Racun",
+    "Terbang"
+  ],
+  "ciri_khas": "Berbentuk naga yang muncul dari apel merah dan menghasilkan nektar yang sangat manis.",
+  "deskripsi": "Hydrapple adalah Pokémon bertipe Rumput/Naga dari Generasi IX yang merupakan evolusi Dipplin dan memiliki kekuatan nektar manis untuk menyerang lawan."
+},
+{
+  "nama": "Okidogi",
+  "nomor_pokedex": "#1014",
+  "kategori": "Retainer Pokémon",
+  "tipe": [
+    "Racun",
+    "Petarung"
+  ],
+  "generasi": "IX",
+  "tinggi": "1.8 m",
+  "berat": "92.0 kg",
+  "kemampuan": "Toxic Chain",
+  "asal": "Kitakami",
+  "status": "Legendary Pokémon",
+  "evolusi": "Tidak ada",
+  "kelemahan": [
+    "Tanah",
+    "Terbang",
+    "Psikis"
+  ],
+  "ciri_khas": "Memiliki tubuh besar berwarna hitam-biru dengan rantai ungu beracun di lehernya.",
+  "deskripsi": "Okidogi adalah Pokémon Legendaris bertipe Racun/Petarung dari Kitakami yang terkenal karena kekuatan fisik dan kemampuan Toxic Chain."
+}
+]
+  
